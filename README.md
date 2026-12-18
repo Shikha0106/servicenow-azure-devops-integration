@@ -110,11 +110,3 @@ testing scenarios and technical recommendations, is available
 in my guest article published on the Getint blog:
 
 [How to Integrate ServiceNow and Azure DevOps Using Getint: Expert Guide](https://www.getint.io/blog/servicenow-azure-devops-integration-getint)
-
-## About the Author
-
-Shikha Atoliya
-
-Senior ServiceNow Technical Consultant with experience in
-enterprise integrations, ITSM, workflow automation and
-Azure DevOps.
