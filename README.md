@@ -118,12 +118,3 @@ Shikha Atoliya
 Senior ServiceNow Technical Consultant with experience in
 enterprise integrations, ITSM, workflow automation and
 Azure DevOps.
-
-## Disclosure
-
-This technical evaluation was conducted as part of a paid
-content collaboration with Getint.
-
-The observations are based on test scenarios rather than
-a production implementation. The views expressed are personal
-and do not represent my employer.
